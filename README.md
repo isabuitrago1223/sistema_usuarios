@@ -103,16 +103,17 @@ Evidencias del sistema
  
  // Creación del entorno virtual coon el venv
 
-<img width="223" height="140" alt="activación del entorno" src="https://github.com/user-attachments/assets/c99dd8c6-18f9-4962-b89c-f96e276fe410" />
+<img width="223" height="140" alt="activación del entorno" src="https://github.com/user-attachments/assets/ab44168b-29c9-4e04-bb49-be9f07a24959" />
+
 
 Instalación de dependencias
  
- <img width="611" height="323" alt="instalación + requirements txt creado" src="https://github.com/user-attachments/assets/190e8832-bb08-42ec-8ba0-178410882098" />
+<img width="611" height="323" alt="instalación + requirements txt creado" src="https://github.com/user-attachments/assets/65b35a89-8bf9-404b-84e2-5cc1171dc52c" />
 
 
  Ejecución del sistema
 
-<img width="303" height="398" alt="ejecución del sistema funcionando" src="https://github.com/user-attachments/assets/75fb9dac-ad40-461f-bc3d-2ce723e436a3" />
+<img width="303" height="398" alt="ejecución del sistema funcionando" src="https://github.com/user-attachments/assets/3463aa65-cf87-49dd-89ea-4c7445570a76" />
 
 
 --- 
